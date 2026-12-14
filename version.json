@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.0",
+  "versionCode": 4,
+  "versionName": "1.2.0",
   "apkUrl": "https://github.com/alex-mzh/vivo-style-lab/releases/latest/download/vsl.apk",
-  "changelog": "Обновление Vivo Style Lab"
+  "changelog": "Свайпы между вкладками и принудительная проверка обновлений в верхней панели."
 }
